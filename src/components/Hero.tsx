@@ -23,7 +23,7 @@ export const Hero: React.FC = () => {
                 unoptimized
               />
             </div>
-            <span>Roblox Developer & QA Tester</span>
+            <span>Roblox Scripter, Modeler &amp; QA Tester</span>
           </div>
 
           {/* Headline */}
@@ -36,8 +36,8 @@ export const Hero: React.FC = () => {
         {/* Right Column: Narrative & Action Buttons */}
         <div className="lg:col-span-5 space-y-6 lg:pl-4">
           <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-            Scripting gameplay systems, testing game experiences, finding issues
-            and helping developers deliver better Roblox games.
+            I script gameplay systems, model stylized characters and environments,
+            and test Roblox games to catch issues before players do.
           </p>
 
           {/* Buttons: View My Work ↗ & Hire Me */}
