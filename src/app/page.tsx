@@ -1,4 +1,5 @@
 import React from "react";
+import { ModelingSection } from "@/components/ModelingSection";
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { GameGalleryCarousel } from "@/components/GameGalleryCarousel";
@@ -34,6 +35,8 @@ export default function Home() {
 
         {/* 7. Technical Skills Matrix */}
         <SkillsSection />
+
+        <ModelingSection />
 
         {/* 9. Background & Methodology */}
         <AboutSection />

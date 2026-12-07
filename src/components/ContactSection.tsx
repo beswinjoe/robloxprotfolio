@@ -56,7 +56,7 @@ export const ContactSection: React.FC = () => {
           Get in Touch
         </h2>
         <p className="mt-2 max-w-2xl text-base text-slate-600 leading-relaxed font-normal">
-          Available for Roblox game quality assurance cycles, regression testing, and Luau gameplay scripting engagements.
+          Available for Roblox game quality assurance cycles, regression testing, Luau gameplay scripting, and 3D modeling.
         </p>
 
         {/* Status Pill */}
@@ -197,7 +197,7 @@ export const ContactSection: React.FC = () => {
             Send an Engagement Inquiry
           </h3>
           <p className="text-sm text-slate-500 mb-6 font-normal">
-            Direct dispatch for game QA audits, regression testing, or Luau scripting contracts.
+            Direct dispatch for game QA audits, regression testing, Luau scripting, or 3D modeling projects.
           </p>
 
           {submitted ? (
@@ -277,6 +277,7 @@ export const ContactSection: React.FC = () => {
                   className="w-full rounded-xl border border-gray-200 bg-gray-50/60 px-3.5 py-2.5 text-xs sm:text-sm text-slate-900 focus:border-slate-900 focus:bg-white focus:outline-none transition-colors"
                 >
                   <option value="QA Testing">Game QA Testing & Defect Audit</option>
+                  <option value="3D Modeling">Roblox 3D Modeling</option>
                   <option value="Luau Scripting">Roblox Luau Gameplay Scripting</option>
                   <option value="Regression & Live-Ops">Regression & Live-Ops Testing</option>
                   <option value="Systems Consultation">Gameplay Systems Consultation</option>

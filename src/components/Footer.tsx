@@ -46,6 +46,9 @@ export const Footer: React.FC = () => {
           <Link href="#gallery" className="hover:text-slate-950 transition-colors">
             Games
           </Link>
+          <Link href="#modeling" className="hover:text-slate-950 transition-colors">
+            Modeling
+          </Link>
           <Link href="#about" className="hover:text-slate-950 transition-colors">
             About
           </Link>

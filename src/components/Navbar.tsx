@@ -22,6 +22,7 @@ export const Navbar: React.FC = () => {
     { name: "QA Testing", href: "#qa-testing" },
     { name: "Bug Reports", href: "#bug-reports" },
     { name: "Games", href: "#gallery" },
+    { name: "Modeling", href: "#modeling" },
     { name: "About", href: "#about" },
   ];
 
