@@ -9,26 +9,26 @@ import {
 export const PORTFOLIO_HERO = {
   name: "Beswin Joe",
   username: "beswinjee",
-  role: "Roblox Developer & QA Tester",
+  role: "Roblox Developer & Game Analyst",
   website: "beswinjoe.me/roblox",
   tagline:
-    "I script gameplay systems, test game experiences, identify bugs and help developers improve their Roblox games.",
-  headline: "I build and test",
+    "I analyze player experience, script gameplay in Luau, and model 3D assets for Roblox.",
+  headline: "I build and analyze",
   headlineAccent: "Roblox games.",
-  availability: "Available for QA testing & Luau scripting",
+  availability: "Available for game analysis & Luau scripting",
 };
 
 export const PORTFOLIO_STATS: PortfolioStatistic[] = [
   {
-    label: "Games Tested",
+    label: "Games Reviewed",
     value: "20+",
-    subtext: "Documented testing records",
+    subtext: "Roblox projects",
     verifiedStatus: "Documented",
   },
   {
-    label: "Paid QA Contracts",
+    label: "Paid Contracts",
     value: "15+",
-    subtext: "Studio QA contracts",
+    subtext: "Studio projects",
     verifiedStatus: "Verified",
   },
   {
@@ -38,7 +38,7 @@ export const PORTFOLIO_STATS: PortfolioStatistic[] = [
     verifiedStatus: "Documented",
   },
   {
-    label: "Earned in QA",
+    label: "Project Earnings",
     value: "10K+ R$",
     subtext: "Robux payouts & $3+ supporter earnings",
     verifiedStatus: "Verified",
@@ -133,7 +133,7 @@ export const GALLERY_GAMES = [
   },
 ];
 
-// Games Tested - ONLY real thumbnail games, no blank placeholders!
+// Games Reviewed - ONLY real thumbnail games, no blank placeholders!
 export const QA_RECORDS: QARecord[] = [
   {
     id: "qa-01",
@@ -571,12 +571,12 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     ],
   },
   {
-    title: "Quality Assurance",
+    title: "Game Analysis",
     description:
-      "Systematic defect discovery, clear documentation, and developer-aligned diagnostics.",
+      "I review progression, multiplayer interactions and controls across devices.",
     skills: [
       {
-        name: "Gameplay Testing",
+        name: "Gameplay & Progression",
         description:
           "Evaluating rule adherence, game balance pacing, and player friction points.",
         level: "Core",
@@ -619,5 +619,4 @@ export const CONTACT_INFO = {
   discord: "beswinjoe",
   email: "beswinjoewrk@gmail.com",
   robloxProfile: "https://www.roblox.com/users/profile?username=beswinjee",
-  qaCentralProfile: "https://qacentral.example.com/testers/beswinjee",
 };

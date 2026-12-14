@@ -4,7 +4,7 @@ import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { GameGalleryCarousel } from "@/components/GameGalleryCarousel";
 import { Stats } from "@/components/Stats";
-import { QATestingSection } from "@/components/QATestingSection";
+import { GameAnalysisSection } from "@/components/GameAnalysisSection";
 import { BugReportSystem } from "@/components/BugReportSystem";
 import { SkillsSection } from "@/components/SkillsSection";
 import { AboutSection } from "@/components/AboutSection";
@@ -27,8 +27,8 @@ export default function Home() {
         {/* 4. Minimal Statistics Section with Verified Disclosures */}
         <Stats />
 
-        {/* 5. QA Testing Portfolio (Paid Studio QA, QA Central Archive, Additional Records) */}
-        <QATestingSection />
+        {/* 5. Game Analysis Portfolio (Paid Studio QA, QA Central Archive, Additional Records) */}
+        <GameAnalysisSection />
 
         {/* 6. Documented Bug Reports & Reproducible Case Studies */}
         <BugReportSystem />

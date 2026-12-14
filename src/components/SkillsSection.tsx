@@ -11,10 +11,10 @@ export const SkillsSection: React.FC = () => {
           <span>PROVEN SKILLS</span>
         </div>
         <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-950 font-sans">
-          Technical Skills & QA Competencies
+          Technical Skills
         </h2>
         <p className="mt-2 max-w-2xl text-base text-slate-600 leading-relaxed font-normal">
-          Direct proficiencies developed across hands-on Roblox Studio scripting and game QA testing cycles.
+          How I build gameplay systems and evaluate the player experience.
         </p>
       </div>
 

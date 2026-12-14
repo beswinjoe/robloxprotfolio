@@ -19,7 +19,7 @@ export const Navbar: React.FC = () => {
 
   const navLinks = [
     { name: "Home", href: "#hero", active: true },
-    { name: "QA Testing", href: "#qa-testing" },
+    { name: "Game Analysis", href: "#game-analysis" },
     { name: "Bug Reports", href: "#bug-reports" },
     { name: "Games", href: "#gallery" },
     { name: "Modeling", href: "#modeling" },

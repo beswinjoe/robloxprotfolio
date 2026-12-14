@@ -12,7 +12,7 @@ interface RobloxGameFrameProps {
 export const RobloxGameFrame: React.FC<RobloxGameFrameProps> = ({
   gameName,
   gameId,
-  category = "QA Testing Capture",
+  category = "Game Analysis Capture",
   bugId,
   aspectRatio = "video",
   className = "",

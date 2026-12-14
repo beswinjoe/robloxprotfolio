@@ -23,12 +23,12 @@ export const Hero: React.FC = () => {
                 unoptimized
               />
             </div>
-            <span>Roblox Scripter, Modeler &amp; QA Tester</span>
+            <span>Roblox Scripter, Modeler &amp; Game Analyst</span>
           </div>
 
           {/* Headline */}
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-slate-950 font-sans leading-[1.08]">
-            I build and test <br />
+            I build and analyze <br />
             <span className="text-rose-500">Roblox games.</span>
           </h1>
         </div>
@@ -36,14 +36,13 @@ export const Hero: React.FC = () => {
         {/* Right Column: Narrative & Action Buttons */}
         <div className="lg:col-span-5 space-y-6 lg:pl-4">
           <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-            I script gameplay systems, model stylized characters and environments,
-            and test Roblox games to catch issues before players do.
+            I analyze how players progress, where they get stuck, and what developers can change. I also script gameplay in Luau and build 3D models.
           </p>
 
           {/* Buttons: View My Work ↗ & Hire Me */}
           <div className="flex flex-wrap items-center gap-3 pt-1">
             <Link
-              href="#qa-testing"
+              href="#game-analysis"
               className="inline-flex items-center gap-2 rounded-xl bg-slate-950 px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-slate-800 transition-all active:scale-95 group"
             >
               <span>View My Work</span>

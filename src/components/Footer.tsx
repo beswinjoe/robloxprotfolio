@@ -28,7 +28,7 @@ export const Footer: React.FC = () => {
             <span className="font-sans text-slate-500">@{PORTFOLIO_HERO.username}</span>
           </div>
           <p className="text-xs text-slate-500 max-w-sm">
-            Roblox Developer & QA Tester. Building solid gameplay systems and executing thorough QA audits.
+            Roblox Developer & Game Analyst. Gameplay analysis, Luau scripting and 3D modeling.
           </p>
         </div>
 
@@ -37,8 +37,8 @@ export const Footer: React.FC = () => {
           <Link href="#hero" className="hover:text-slate-950 transition-colors">
             Home
           </Link>
-          <Link href="#qa-testing" className="hover:text-slate-950 transition-colors">
-            QA Testing
+          <Link href="#game-analysis" className="hover:text-slate-950 transition-colors">
+            Game Analysis
           </Link>
           <Link href="#bug-reports" className="hover:text-slate-950 transition-colors">
             Bug Reports

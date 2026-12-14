@@ -35,14 +35,14 @@ const plusJakartaSans = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Beswin Joe — Roblox Developer & QA Tester",
+  title: "Beswin Joe — Roblox Developer & Game Analyst",
   description:
-    "Portfolio of Beswin Joe (beswinjee) — Roblox Luau Scripter, Gameplay Systems Developer, and Game QA Tester.",
+    "Portfolio of Beswin Joe (beswinjee) — Roblox Luau Scripter, Gameplay Systems Developer, and Game Analyst.",
   keywords: [
     "Beswin Joe",
     "beswinjee",
     "Roblox Developer",
-    "Roblox QA Tester",
+    "Roblox Game Analyst",
     "Luau Scripting",
     "Roblox Studio",
     "Game Testing",
@@ -50,18 +50,18 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Beswin Joe", url: "https://beswinjoe.me/roblox" }],
   openGraph: {
-    title: "Beswin Joe — Roblox Developer & QA Tester",
+    title: "Beswin Joe — Roblox Developer & Game Analyst",
     description:
-      "I script gameplay systems, test game experiences, identify bugs and help developers improve their Roblox games.",
+      "I analyze player experience, script gameplay in Luau, and model 3D assets for Roblox.",
     type: "website",
     locale: "en_US",
     siteName: "Beswin Joe Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Beswin Joe — Roblox Developer & QA Tester",
+    title: "Beswin Joe — Roblox Developer & Game Analyst",
     description:
-      "Roblox Luau Scripter, Gameplay Systems Developer, and Game QA Tester.",
+      "Roblox Luau Scripter, Gameplay Systems Developer, and Game Analyst.",
   },
   icons: {
     icon: [

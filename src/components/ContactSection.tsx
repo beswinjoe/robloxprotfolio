@@ -18,7 +18,7 @@ export const ContactSection: React.FC = () => {
   const [formData, setFormData] = useState({
     name: "",
     contact: "",
-    serviceType: "QA Testing",
+    serviceType: "Game Analysis",
     projectDetails: "",
   });
   const [submitted, setSubmitted] = useState(false);
@@ -40,7 +40,7 @@ export const ContactSection: React.FC = () => {
       `[Roblox Inquiry - ${formData.serviceType}] From ${formData.name || "Developer"}`
     );
     const body = encodeURIComponent(
-      `Hi Beswin,\n\nI saw your Roblox Developer & QA Tester portfolio.\n\nProject Scope:\n${formData.projectDetails}\n\nContact Handle: ${formData.contact}\n`
+      `Hi Beswin,\n\nI saw your Roblox Developer & Game Analyst portfolio.\n\nProject Scope:\n${formData.projectDetails}\n\nContact Handle: ${formData.contact}\n`
     );
     window.location.href = `mailto:${CONTACT_INFO.email}?subject=${subject}&body=${body}`;
   };
@@ -56,7 +56,7 @@ export const ContactSection: React.FC = () => {
           Get in Touch
         </h2>
         <p className="mt-2 max-w-2xl text-base text-slate-600 leading-relaxed font-normal">
-          Available for Roblox game quality assurance cycles, regression testing, Luau gameplay scripting, and 3D modeling.
+          Available for Roblox game analysis, player experience reviews, Luau gameplay scripting, and 3D modeling.
         </p>
 
         {/* Status Pill */}
@@ -165,39 +165,15 @@ export const ContactSection: React.FC = () => {
             </a>
           </div>
 
-          {/* QA Central Archive */}
-          <div className="rounded-2xl border border-gray-200/90 bg-white p-4 sm:p-5 flex items-center justify-between shadow-2xs hover:shadow-md transition-all">
-            <div className="flex items-center gap-3.5">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-blue-50 text-blue-600 font-bold text-xs">
-                QA
-              </div>
-              <div>
-                <div className="text-xs font-semibold text-slate-400">QA Central Record</div>
-                <div className="text-sm font-semibold text-slate-950">
-                  Tester Résumé Archive
-                </div>
-              </div>
-            </div>
-            <a
-              href={CONTACT_INFO.qaCentralProfile}
-              target="_blank"
-              rel="noreferrer"
-              className="rounded-full border border-gray-200 bg-gray-50 px-3.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-gray-100 transition-colors flex items-center gap-1.5 shadow-2xs"
-            >
-              <span>View</span>
-              <ArrowUpRight className="h-3.5 w-3.5 text-slate-400" />
-            </a>
-          </div>
-
         </div>
 
         {/* Right: Proposal Form */}
         <div className="lg:col-span-7 rounded-3xl border border-gray-200/90 bg-white p-7 sm:p-9 shadow-xs">
           <h3 className="text-xl font-bold text-slate-950 tracking-tight mb-1">
-            Send an Engagement Inquiry
+            Tell me about your game
           </h3>
           <p className="text-sm text-slate-500 mb-6 font-normal">
-            Direct dispatch for game QA audits, regression testing, Luau scripting, or 3D modeling projects.
+            Choose a service and describe what you want to improve.
           </p>
 
           {submitted ? (
@@ -276,7 +252,7 @@ export const ContactSection: React.FC = () => {
                   }
                   className="w-full rounded-xl border border-gray-200 bg-gray-50/60 px-3.5 py-2.5 text-xs sm:text-sm text-slate-900 focus:border-slate-900 focus:bg-white focus:outline-none transition-colors"
                 >
-                  <option value="QA Testing">Game QA Testing & Defect Audit</option>
+                  <option value="Game Analysis">Game Analysis & Player Experience</option>
                   <option value="3D Modeling">Roblox 3D Modeling</option>
                   <option value="Luau Scripting">Roblox Luau Gameplay Scripting</option>
                   <option value="Regression & Live-Ops">Regression & Live-Ops Testing</option>
@@ -291,7 +267,7 @@ export const ContactSection: React.FC = () => {
                 <textarea
                   required
                   rows={4}
-                  placeholder="Describe your Roblox game, platform targets (PC/Mobile), timeline, and required testing scope..."
+                  placeholder="Describe your Roblox game, platform targets (PC/Mobile), timeline, and goals..."
                   value={formData.projectDetails}
                   onChange={(e) =>
                     setFormData({ ...formData, projectDetails: e.target.value })

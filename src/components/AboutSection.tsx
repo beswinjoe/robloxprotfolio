@@ -12,7 +12,7 @@ export const AboutSection: React.FC = () => {
             <span>BACKGROUND & METHODOLOGY</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-950 font-sans leading-tight">
-            Bridging Luau Scripting & Professional QA
+            How I approach game analysis
           </h2>
           <p className="text-base text-slate-600 leading-relaxed font-normal">
             I work directly with independent Roblox creators and studios to ensure game experiences are mechanically solid, well-replicated, and bug-free before launch.
@@ -52,16 +52,16 @@ export const AboutSection: React.FC = () => {
               About Beswin Joe (@beswinjee)
             </h3>
             <p>
-              As a Roblox developer and QA tester, I focus on delivering game experiences that are technically resilient and polished. Games often fail to retain players not due to poor ideas, but because subtle network desynchronization, physics tunneling, or UI glitches break player immersion during the critical initial onboarding loop.
+              As a Game Analyst, I follow the player’s path from the first interaction to the next objective. I look for unclear feedback, stalled progression and controls that get in the way.
             </p>
             <p>
-              Over 15 documented testing projects—including 9 confirmed paid testing cycles and QA Central résumé records—I have established a reliable testing pipeline verifying client prediction, debounce timers, server replication, and touchscreen accessibility across PC and mobile viewports.
+              My Luau experience helps me trace those moments back to the game systems involved. I document the conditions, recommend a change and check the result on desktop and mobile.
             </p>
           </div>
 
           <div className="pt-5 border-t border-gray-100">
             <h4 className="text-xs font-bold uppercase tracking-wider text-slate-900 mb-4">
-              4-Stage Testing Pipeline
+              My review process
             </h4>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
               <div className="rounded-2xl border border-gray-100 bg-gray-50 p-4">

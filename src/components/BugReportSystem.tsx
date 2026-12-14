@@ -55,7 +55,7 @@ export const BugReportSystem: React.FC = () => {
           Bug Reports & Case Studies
         </h2>
         <p className="mt-2 max-w-2xl text-base text-slate-600 leading-relaxed font-normal">
-          Structured diagnostic reports with deterministic reproduction steps, root cause analysis, and developer remediation recommendations.
+          Each report covers the player impact, steps to reproduce the issue and a proposed fix.
         </p>
 
         {/* Severity Tabs & Filter */}
