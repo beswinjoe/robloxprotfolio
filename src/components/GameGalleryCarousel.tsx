@@ -13,8 +13,8 @@ export const GameGalleryCarousel: React.FC = () => {
       {/* Curved / perspective marquee wrapper */}
       <div className="relative w-full overflow-hidden">
         {/* Soft edge blur gradient masks */}
-        <div className="pointer-events-none absolute top-0 bottom-0 left-0 w-16 sm:w-28 bg-gradient-to-r from-white to-transparent z-10" />
-        <div className="pointer-events-none absolute top-0 bottom-0 right-0 w-16 sm:w-28 bg-gradient-to-l from-white to-transparent z-10" />
+        <div className="pointer-events-none absolute top-0 bottom-0 left-0 w-16 sm:w-28 bg-gradient-to-r from-black to-transparent z-10" />
+        <div className="pointer-events-none absolute top-0 bottom-0 right-0 w-16 sm:w-28 bg-gradient-to-l from-black to-transparent z-10" />
 
         {/* Continuous Animated Carousel */}
         <div className="animate-carousel py-4 flex items-center gap-5 sm:gap-6">
@@ -41,7 +41,7 @@ export const GameGalleryCarousel: React.FC = () => {
             return (
               <div
                 key={`${game.title}-${idx}`}
-                className={`relative shrink-0 overflow-hidden rounded-3xl border border-gray-100 bg-gray-50 shadow-md shadow-gray-200/60 transition-all duration-300 hover:scale-105 hover:shadow-xl hover:z-20 cursor-pointer ${rotationClass} ${widthClass}`}
+                className={`relative shrink-0 overflow-hidden rounded-3xl border border-zinc-800 bg-zinc-900 shadow-md shadow-gray-200/60 transition-all duration-300 hover:scale-105 hover:shadow-xl hover:z-20 cursor-pointer ${rotationClass} ${widthClass}`}
               >
                 <Image
                   src={game.image}

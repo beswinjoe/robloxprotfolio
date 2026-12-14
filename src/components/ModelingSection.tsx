@@ -2,8 +2,8 @@ import Image from "next/image";
 
 export function ModelingSection() {
   return (
-    <section id="modeling" aria-labelledby="modeling-title" className="mx-auto max-w-7xl scroll-mt-20 border-t border-gray-100 px-4 py-20 sm:px-6 lg:px-8">
-      <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-rose-600">3D Modeling</p>
+    <section id="modeling" aria-labelledby="modeling-title" className="mx-auto max-w-7xl scroll-mt-20 border-t border-zinc-800 px-4 py-20 sm:px-6 lg:px-8">
+      <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-rose-400">3D Modeling</p>
       <h2 id="modeling-title" className="mb-8 text-3xl font-extrabold tracking-tight sm:text-4xl">
         Wanna see my builds?
       </h2>

@@ -7,8 +7,8 @@
 }
 
 :root {
-  --background: #ffffff;
-  --foreground: #0f172a;
+  --background: #000000;
+  --foreground: #fafafa;
   --muted: #64748b;
   --border-light: #e2e8f0;
   --accent-pink: #f43f5e;
@@ -17,9 +17,9 @@
 
 html {
   scroll-behavior: smooth;
-  background-color: #ffffff;
-  color: #0f172a;
-  color-scheme: light;
+  background-color: #000000;
+  color: #fafafa;
+  color-scheme: dark;
 }
 
 *,
@@ -57,8 +57,8 @@ h6 {
 }
 
 body {
-  background: #ffffff;
-  color: #0f172a;
+  background: #000000;
+  color: #fafafa;
   overflow-x: hidden;
 }
 
@@ -69,11 +69,11 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #f8fafc;
+  background: #09090b;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
+  background: #52525b;
   border-radius: 4px;
 }
 
@@ -124,7 +124,7 @@ body {
   max-width: 42rem;
   aspect-ratio: 1.1;
   margin: auto;
-  background: radial-gradient(ellipse closest-side, #ffe4eb 0%, transparent 100%);
+  background: radial-gradient(ellipse closest-side, #62132c 0%, transparent 100%);
 }
 .voxel-field {
   position: absolute;
@@ -192,7 +192,7 @@ body {
   .hero-copy p:nth-of-type(2) { animation-delay: .16s; }
   .hero-copy > div { animation-delay: .24s; }
   @supports (animation-timeline: view()) {
-    main section:not(#hero) > h2, #modeling figure, #game-analysis article {
+    main section:not(#hero) > h2, #modeling figure {
       animation: arrive linear both;
       animation-timeline: view();
       animation-range: entry 0% entry 30%;

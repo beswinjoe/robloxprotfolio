@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     "Luau Scripting",
     "Roblox Studio",
     "Roblox Data Analytics",
-    "Bug Reporting",
+    "Python", "SQL",
   ],
   authors: [{ name: "Beswin Joe", url: "https://beswinjoe.me/roblox" }],
   openGraph: {
@@ -75,8 +75,8 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#ffffff",
-  colorScheme: "light",
+  themeColor: "#000000",
+  colorScheme: "dark",
 };
 
 export default function RootLayout({
@@ -87,7 +87,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`scroll-smooth bg-white text-slate-900 ${plusJakartaSans.variable} ${plusJakartaSans.className}`}
+      className={`scroll-smooth bg-black text-zinc-100 ${plusJakartaSans.variable} ${plusJakartaSans.className}`}
     >
       <head>
         <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
@@ -95,7 +95,7 @@ export default function RootLayout({
         <link rel="apple-touch-icon" href="/apple-icon.png?v=2" />
       </head>
       <body
-        className={`min-h-screen bg-white text-slate-900 antialiased selection:bg-rose-500 selection:text-white ${plusJakartaSans.className}`}
+        className={`min-h-screen bg-black text-zinc-100 antialiased selection:bg-rose-500 selection:text-white ${plusJakartaSans.className}`}
       >
         {children}
       </body>

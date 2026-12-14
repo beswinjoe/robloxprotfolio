@@ -46,21 +46,21 @@ export const ContactSection: React.FC = () => {
   };
 
   return (
-    <section id="contact" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-gray-100">
+    <section id="contact" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-zinc-800">
       <div className="mb-12">
-        <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-rose-600 mb-2">
+        <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-rose-400 mb-2">
           <ShieldCheck className="h-4 w-4" />
           <span>CONTACT & HIRE</span>
         </div>
-        <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-950 font-sans">
+        <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-zinc-100 font-sans">
           Get in Touch
         </h2>
-        <p className="mt-2 max-w-2xl text-base text-slate-600 leading-relaxed font-normal">
+        <p className="mt-2 max-w-2xl text-base text-zinc-300 leading-relaxed font-normal">
           Available for Roblox game analysis, player experience reviews, Luau gameplay scripting, and 3D modeling.
         </p>
 
         {/* Status Pill */}
-        <div className="mt-4 inline-flex items-center gap-2.5 rounded-full border border-emerald-200 bg-emerald-50 px-4 py-1.5 text-xs text-emerald-800 font-medium shadow-2xs">
+        <div className="mt-4 inline-flex items-center gap-2.5 rounded-full border border-emerald-200 bg-emerald-950 px-4 py-1.5 text-xs text-emerald-300 font-medium shadow-2xs">
           <span className="relative flex h-2 w-2">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
             <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
@@ -73,26 +73,26 @@ export const ContactSection: React.FC = () => {
         {/* Left: Contact Cards */}
         <div className="lg:col-span-5 space-y-3.5">
           {/* Discord Card */}
-          <div className="rounded-2xl border border-gray-200/90 bg-white p-4 sm:p-5 flex items-center justify-between shadow-2xs hover:shadow-md transition-all">
+          <div className="rounded-2xl border border-zinc-800/90 bg-zinc-950 p-4 sm:p-5 flex items-center justify-between shadow-2xs hover:shadow-md transition-all">
             <div className="flex items-center gap-3.5">
               <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#5865F2]/10 text-[#5865F2]">
                 <MessageSquare className="h-5 w-5" />
               </div>
               <div>
                 <div className="text-xs font-semibold text-slate-400">Discord</div>
-                <div className="text-sm font-bold font-sans text-slate-950">
+                <div className="text-sm font-bold font-sans text-zinc-100">
                   {CONTACT_INFO.discord}
                 </div>
               </div>
             </div>
             <button
               onClick={() => copyToClipboard(CONTACT_INFO.discord, "discord")}
-              className="rounded-full border border-gray-200 bg-gray-50 px-3.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-gray-100 transition-colors flex items-center gap-1.5 shadow-2xs"
+              className="rounded-full border border-zinc-800 bg-zinc-900 px-3.5 py-1.5 text-xs font-semibold text-zinc-100 hover:bg-zinc-800 transition-colors flex items-center gap-1.5 shadow-2xs"
             >
               {copiedField === "discord" ? (
                 <>
-                  <Check className="h-3.5 w-3.5 text-emerald-600" />
-                  <span className="text-emerald-700">Copied</span>
+                  <Check className="h-3.5 w-3.5 text-emerald-300" />
+                  <span className="text-emerald-300">Copied</span>
                 </>
               ) : (
                 <>
@@ -104,26 +104,26 @@ export const ContactSection: React.FC = () => {
           </div>
 
           {/* Email Card */}
-          <div className="rounded-2xl border border-gray-200/90 bg-white p-4 sm:p-5 flex items-center justify-between shadow-2xs hover:shadow-md transition-all">
+          <div className="rounded-2xl border border-zinc-800/90 bg-zinc-950 p-4 sm:p-5 flex items-center justify-between shadow-2xs hover:shadow-md transition-all">
             <div className="flex items-center gap-3.5">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-rose-50 text-rose-600">
+              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-rose-950 text-rose-400">
                 <Mail className="h-5 w-5" />
               </div>
               <div>
                 <div className="text-xs font-semibold text-slate-400">Email</div>
-                <div className="text-sm font-semibold text-slate-950">
+                <div className="text-sm font-semibold text-zinc-100">
                   {CONTACT_INFO.email}
                 </div>
               </div>
             </div>
             <button
               onClick={() => copyToClipboard(CONTACT_INFO.email, "email")}
-              className="rounded-full border border-gray-200 bg-gray-50 px-3.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-gray-100 transition-colors flex items-center gap-1.5 shadow-2xs"
+              className="rounded-full border border-zinc-800 bg-zinc-900 px-3.5 py-1.5 text-xs font-semibold text-zinc-100 hover:bg-zinc-800 transition-colors flex items-center gap-1.5 shadow-2xs"
             >
               {copiedField === "email" ? (
                 <>
-                  <Check className="h-3.5 w-3.5 text-emerald-600" />
-                  <span className="text-emerald-700">Copied</span>
+                  <Check className="h-3.5 w-3.5 text-emerald-300" />
+                  <span className="text-emerald-300">Copied</span>
                 </>
               ) : (
                 <>
@@ -135,9 +135,9 @@ export const ContactSection: React.FC = () => {
           </div>
 
           {/* Roblox Profile */}
-          <div className="rounded-2xl border border-gray-200/90 bg-white p-4 sm:p-5 flex items-center justify-between shadow-2xs hover:shadow-md transition-all">
+          <div className="rounded-2xl border border-zinc-800/90 bg-zinc-950 p-4 sm:p-5 flex items-center justify-between shadow-2xs hover:shadow-md transition-all">
             <div className="flex items-center gap-3.5">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-rose-50/70 border border-rose-100 p-1.5 shadow-2xs">
+              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-rose-950/70 border border-rose-100 p-1.5 shadow-2xs">
                 <Image
                   src="/logo.png"
                   alt="Beswin Joe Logo"
@@ -149,7 +149,7 @@ export const ContactSection: React.FC = () => {
               </div>
               <div>
                 <div className="text-xs font-semibold text-slate-400">Roblox Profile</div>
-                <div className="text-sm font-semibold text-slate-950">
+                <div className="text-sm font-semibold text-zinc-100">
                   @{PORTFOLIO_HERO.username}
                 </div>
               </div>
@@ -158,7 +158,7 @@ export const ContactSection: React.FC = () => {
               href={CONTACT_INFO.robloxProfile}
               target="_blank"
               rel="noreferrer"
-              className="rounded-full border border-gray-200 bg-gray-50 px-3.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-gray-100 transition-colors flex items-center gap-1.5 shadow-2xs"
+              className="rounded-full border border-zinc-800 bg-zinc-900 px-3.5 py-1.5 text-xs font-semibold text-zinc-100 hover:bg-zinc-800 transition-colors flex items-center gap-1.5 shadow-2xs"
             >
               <span>Profile</span>
               <ArrowUpRight className="h-3.5 w-3.5 text-slate-400" />
@@ -168,30 +168,30 @@ export const ContactSection: React.FC = () => {
         </div>
 
         {/* Right: Proposal Form */}
-        <div className="lg:col-span-7 rounded-3xl border border-gray-200/90 bg-white p-7 sm:p-9 shadow-xs">
-          <h3 className="text-xl font-bold text-slate-950 tracking-tight mb-1">
+        <div className="lg:col-span-7 rounded-3xl border border-zinc-800/90 bg-zinc-950 p-7 sm:p-9 shadow-xs">
+          <h3 className="text-xl font-bold text-zinc-100 tracking-tight mb-1">
             Tell me about your game
           </h3>
-          <p className="text-sm text-slate-500 mb-6 font-normal">
+          <p className="text-sm text-zinc-300 mb-6 font-normal">
             Choose a service and describe what you want to improve.
           </p>
 
           {submitted ? (
-            <div className="rounded-2xl border border-emerald-200 bg-emerald-50/60 p-6 text-center space-y-4">
-              <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-emerald-100 text-emerald-700">
+            <div className="rounded-2xl border border-emerald-200 bg-emerald-950/60 p-6 text-center space-y-4">
+              <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-emerald-950 text-emerald-300">
                 <Check className="h-6 w-6" />
               </div>
-              <h4 className="text-lg font-bold text-slate-900">
+              <h4 className="text-lg font-bold text-zinc-100">
                 Inquiry Draft Prepared
               </h4>
-              <p className="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
+              <p className="text-sm text-zinc-300 max-w-md mx-auto leading-relaxed">
                 Thank you, {formData.name}. Your details for {formData.serviceType} have been recorded. You can also send this inquiry directly via your default email client.
               </p>
               <div className="flex items-center justify-center gap-3 pt-2">
                 <button
                   type="button"
                   onClick={handleMailtoDirect}
-                  className="rounded-full bg-slate-950 px-5 py-2.5 text-xs font-bold text-white hover:bg-slate-800 transition-colors flex items-center gap-2 shadow-xs"
+                  className="rounded-full bg-rose-600 px-5 py-2.5 text-xs font-bold text-white hover:bg-rose-700 transition-colors flex items-center gap-2 shadow-xs"
                 >
                   <Mail className="h-3.5 w-3.5" />
                   <span>Open in Mail Client</span>
@@ -199,7 +199,7 @@ export const ContactSection: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setSubmitted(false)}
-                  className="rounded-full border border-gray-200 bg-white px-5 py-2.5 text-xs font-semibold text-slate-700 hover:bg-gray-50 transition-colors"
+                  className="rounded-full border border-zinc-800 bg-zinc-950 px-5 py-2.5 text-xs font-semibold text-zinc-100 hover:bg-zinc-900 transition-colors"
                 >
                   Edit Message
                 </button>
@@ -209,7 +209,7 @@ export const ContactSection: React.FC = () => {
             <form onSubmit={handleSubmit} className="space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+                  <label className="block text-xs font-semibold text-zinc-100 mb-1.5">
                     Your Name / Studio *
                   </label>
                   <input
@@ -220,12 +220,12 @@ export const ContactSection: React.FC = () => {
                     onChange={(e) =>
                       setFormData({ ...formData, name: e.target.value })
                     }
-                    className="w-full rounded-xl border border-gray-200 bg-gray-50/60 px-3.5 py-2.5 text-xs sm:text-sm text-slate-900 placeholder-slate-400 focus:border-slate-900 focus:bg-white focus:outline-none transition-colors"
+                    className="w-full rounded-xl border border-zinc-800 bg-zinc-900/60 px-3.5 py-2.5 text-xs sm:text-sm text-zinc-100 placeholder-slate-400 focus:border-slate-900 focus:bg-zinc-950 focus:outline-none transition-colors"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+                  <label className="block text-xs font-semibold text-zinc-100 mb-1.5">
                     Contact Handle (Discord / Email) *
                   </label>
                   <input
@@ -236,13 +236,13 @@ export const ContactSection: React.FC = () => {
                     onChange={(e) =>
                       setFormData({ ...formData, contact: e.target.value })
                     }
-                    className="w-full rounded-xl border border-gray-200 bg-gray-50/60 px-3.5 py-2.5 text-xs sm:text-sm text-slate-900 placeholder-slate-400 focus:border-slate-900 focus:bg-white focus:outline-none transition-colors"
+                    className="w-full rounded-xl border border-zinc-800 bg-zinc-900/60 px-3.5 py-2.5 text-xs sm:text-sm text-zinc-100 placeholder-slate-400 focus:border-slate-900 focus:bg-zinc-950 focus:outline-none transition-colors"
                   />
                 </div>
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+                <label className="block text-xs font-semibold text-zinc-100 mb-1.5">
                   Service Category
                 </label>
                 <select
@@ -250,18 +250,18 @@ export const ContactSection: React.FC = () => {
                   onChange={(e) =>
                     setFormData({ ...formData, serviceType: e.target.value })
                   }
-                  className="w-full rounded-xl border border-gray-200 bg-gray-50/60 px-3.5 py-2.5 text-xs sm:text-sm text-slate-900 focus:border-slate-900 focus:bg-white focus:outline-none transition-colors"
+                  className="w-full rounded-xl border border-zinc-800 bg-zinc-900/60 px-3.5 py-2.5 text-xs sm:text-sm text-zinc-100 focus:border-slate-900 focus:bg-zinc-950 focus:outline-none transition-colors"
                 >
                   <option value="Game Analysis">Game Analysis & Player Experience</option>
                   <option value="3D Modeling">Roblox 3D Modeling</option>
                   <option value="Luau Scripting">Roblox Luau Gameplay Scripting</option>
-                  <option value="Regression & Live-Ops">Regression & Live-Ops Testing</option>
+                  <option value="Player Data Analysis">Player Data Analysis (Python & SQL)</option>
                   <option value="Systems Consultation">Gameplay Systems Consultation</option>
                 </select>
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+                <label className="block text-xs font-semibold text-zinc-100 mb-1.5">
                   Project Scope & Details *
                 </label>
                 <textarea
@@ -272,7 +272,7 @@ export const ContactSection: React.FC = () => {
                   onChange={(e) =>
                     setFormData({ ...formData, projectDetails: e.target.value })
                   }
-                  className="w-full rounded-xl border border-gray-200 bg-gray-50/60 px-3.5 py-2.5 text-xs sm:text-sm text-slate-900 placeholder-slate-400 focus:border-slate-900 focus:bg-white focus:outline-none transition-colors leading-relaxed"
+                  className="w-full rounded-xl border border-zinc-800 bg-zinc-900/60 px-3.5 py-2.5 text-xs sm:text-sm text-zinc-100 placeholder-slate-400 focus:border-slate-900 focus:bg-zinc-950 focus:outline-none transition-colors leading-relaxed"
                 />
               </div>
 
@@ -282,7 +282,7 @@ export const ContactSection: React.FC = () => {
                 </span>
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-2 rounded-full bg-slate-950 px-6 py-2.5 text-xs font-bold text-white hover:bg-slate-800 transition-colors shadow-sm active:scale-95"
+                  className="inline-flex items-center gap-2 rounded-full bg-rose-600 px-6 py-2.5 text-xs font-bold text-white hover:bg-rose-700 transition-colors shadow-sm active:scale-95"
                 >
                   <Send className="h-3.5 w-3.5" />
                   <span>Send Inquiry</span>

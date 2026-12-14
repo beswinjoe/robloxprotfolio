@@ -1,5 +1,4 @@
 import {
-  BugReport,
   QARecord,
   ScriptingProject,
   SkillCategory,
@@ -30,12 +29,6 @@ export const PORTFOLIO_STATS: PortfolioStatistic[] = [
     value: "15+",
     subtext: "Studio projects",
     verifiedStatus: "Verified",
-  },
-  {
-    label: "Defects Documented",
-    value: "50+",
-    subtext: "100% reproducible bug reports",
-    verifiedStatus: "Documented",
   },
   {
     label: "Project Earnings",
@@ -425,125 +418,6 @@ export const SCRIPTING_PROJECTS: ScriptingProject[] = [
   },
 ];
 
-export const BUG_REPORTS: BugReport[] = [
-  {
-    id: "BUG-01",
-    bugTitle: "Vehicle Seat Dismount Exploits Vault Wall Collision Bounds",
-    game: "Miami Crime RP [BETA]",
-    severity: "Critical",
-    stepsToReproduce: [
-      "Spawn vehicle and reverse flush against exterior south wall of the Downtown Bank.",
-      "While pressing against the wall surface, tap the Exit Vehicle key (Space / Button Y).",
-      "Observe character dismount position.",
-    ],
-    expectedBehaviour:
-      "Player should dismount on the safe, unobstructed side of the vehicle.",
-    actualBehaviour:
-      "The exit offset pushes the character through the single-sided wall mesh, bypassing security vault doors.",
-    evidenceType: "screenshot",
-    evidenceDescription:
-      "Video demonstrating 100% reproducible vault breach via passenger dismount geometry offset.",
-    suggestedImprovement:
-      "Wrap vehicle exit positions in a Raycast query verifying clear line-of-sight from vehicle root to dismount point.",
-    resolutionStatus: "Confirmed by Dev",
-    category: "Physics",
-    image: "/games/thumbs/miami-crime-rp.jpg",
-  },
-  {
-    id: "BUG-02",
-    bugTitle: "Atomic Pickup Race Condition Causes Item Duplication",
-    game: "Cooked 🍳 [DEV]",
-    severity: "High",
-    stepsToReproduce: [
-      "Place prepared meal on central counter prep surface.",
-      "Position two players directly adjacent to the counter.",
-      "Both players press interact key simultaneously on the same frame.",
-      "Inspect player inventories and counter surface.",
-    ],
-    expectedBehaviour:
-      "Server should grant ownership to first verified packet and reject the second claim.",
-    actualBehaviour:
-      "Both client requests approve concurrently because item existence is checked before locking, cloning the meal.",
-    evidenceType: "screenshot",
-    evidenceDescription:
-      "Network packet timeline showing dual client-claim remotes evaluated concurrently without mutex lock.",
-    suggestedImprovement:
-      "Introduce an atomic ownership lock flag on the item table on the server tick.",
-    resolutionStatus: "Resolved",
-    category: "Economy",
-    image: "/games/thumbs/cooked.jpg",
-  },
-  {
-    id: "BUG-03",
-    bugTitle: "Quest Dialogue Tracker Obstructs Jump Button on Mobile Viewports",
-    game: "The Update Game",
-    severity: "Medium",
-    stepsToReproduce: [
-      "Launch game on mobile device or set Studio emulator to iPhone 12 / 14 resolution.",
-      "Accept active event quest with multi-line objectives.",
-      "Observe bottom right corner of touchscreen overlay.",
-    ],
-    expectedBehaviour:
-      "UI elements should anchor dynamically and respect GuiService safe-area insets, maintaining a clear margin around jump button.",
-    actualBehaviour:
-      "The active quest panel extends into the lower right quad, directly intercepting touch events intended for the jump button.",
-    evidenceType: "screenshot",
-    evidenceDescription:
-      "Touch emulator capture showing quest bounding frame covering 40% of the dynamic jump touch target.",
-    suggestedImprovement:
-      "Anchor the quest tracker to top-left on mobile screen sizes and enable AutomaticSize with clamped max dimensions.",
-    resolutionStatus: "Resolved",
-    category: "Mobile",
-    image: "/games/thumbs/the-update-game.jpg",
-  },
-  {
-    id: "BUG-04",
-    bugTitle: "Proximity Trigger Debounce Failure Floods Server Memory",
-    game: "Don't Wake Up The Baby",
-    severity: "High",
-    stepsToReproduce: [
-      "Navigate to nursery hallway with floorboard hazards.",
-      "Rapidly tap directional keys directly on the floorboard seam.",
-      "Monitor Developer Console (F9) server memory and network ping.",
-    ],
-    expectedBehaviour:
-      "Floorboard trigger should engage a cooldown timer per player instance to avoid spamming noise remotes.",
-    actualBehaviour:
-      "Touch event fires 30–50 times per second without debounce, generating dozens of sound instances and degrading tick rate.",
-    evidenceType: "log",
-    evidenceDescription:
-      "Developer Console logs recording 240+ Sound instances spawned within 4 seconds, increasing ping by 120ms.",
-    suggestedImprovement:
-      "Add strict per-player debounce table using os.clock() checks before firing noise event handlers.",
-    resolutionStatus: "Mitigated",
-    category: "Replication",
-    image: "/games/thumbs/dont-wake-up-the-baby.jpg",
-  },
-  {
-    id: "BUG-05",
-    bugTitle: "Garment Part Sinks Through Conveyor Floor on Framerate Drops",
-    game: "Run a Dry Cleaner!",
-    severity: "High",
-    stepsToReproduce: [
-      "Place 8 garments simultaneously on Tier 2 conveyor belt.",
-      "Throttle client FPS to 20 via Studio microprofiler debug menu.",
-      "Observe physics collision along the belt transition seam.",
-    ],
-    expectedBehaviour:
-      "Garments should remain supported by the conveyor collision bounds regardless of framerate variations.",
-    actualBehaviour:
-      "Discrete physics sub-steps skip collision resolution at lower framerates, dropping garments through the floor mesh.",
-    evidenceType: "screenshot",
-    evidenceDescription:
-      "Garment physics asset trapped in sub-floor void causing customer order queue stalls.",
-    suggestedImprovement:
-      "Use kinematic CFrame translation for conveyor belts instead of raw physics friction constraints.",
-    resolutionStatus: "Resolved",
-    category: "Physics",
-    image: "/games/thumbs/run-a-dry-cleaner.jpg",
-  },
-];
-
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     title: "Development",
@@ -571,45 +445,28 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     ],
   },
   {
-    title: "Game Analysis",
-    description:
-      "I review progression, multiplayer interactions and controls across devices.",
+    title: "Data Analytics",
+    description: "I have a strong background in Python libraries and SQL for cleaning, exploring and visualizing player data.",
     skills: [
       {
-        name: "Gameplay & Progression",
-        description:
-          "Evaluating rule adherence, game balance pacing, and player friction points.",
+        name: "Python · pandas & NumPy",
+        description: "Clean event logs, handle missing values and calculate time between milestones.",
+        level: "Advanced",
+      },
+      {
+        name: "SQL",
+        description: "Join session and event tables, group players into cohorts and compare retention.",
+        level: "Advanced",
+      },
+      {
+        name: "Data visualization",
+        description: "Use Matplotlib and Seaborn to show trends and compare player behavior across devices.",
         level: "Core",
       },
       {
-        name: "Bug Identification",
-        description:
-          "Spotting subtle mechanical glitches, memory leaks, and unhandled edge conditions.",
-        level: "Advanced",
-      },
-      {
-        name: "Bug Reproduction",
-        description:
-          "Formulating deterministic, 100% reproducible step-by-step reports.",
+        name: "Roblox game analytics",
+        description: "Map the steps from first spawn to first reward and identify where players drop off.",
         level: "Core",
-      },
-      {
-        name: "Multiplayer Testing",
-        description:
-          "Testing concurrency, race conditions, atomic item claims, and state divergence.",
-        level: "Advanced",
-      },
-      {
-        name: "UI Testing",
-        description:
-          "Evaluating mobile safe-area insets, touch button accessibility, and scaling.",
-        level: "Proficient",
-      },
-      {
-        name: "Hitbox & Physics Testing",
-        description:
-          "Verifying raycast bounds, lag compensation, and high-velocity tunneling.",
-        level: "Advanced",
       },
     ],
   },

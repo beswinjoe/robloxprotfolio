@@ -1,24 +1,22 @@
 import React from "react";
-import { Gamepad2, Layers, Code2, DollarSign } from "lucide-react";
+import { Gamepad2, Layers, DollarSign } from "lucide-react";
 import { PORTFOLIO_STATS } from "@/data/portfolioData";
 
 export const Stats: React.FC = () => {
   const getIcon = (idx: number) => {
     switch (idx) {
       case 0:
-        return <Gamepad2 className="h-6 w-6 text-slate-800" />;
+        return <Gamepad2 className="h-6 w-6 text-zinc-100" />;
       case 1:
-        return <Layers className="h-6 w-6 text-slate-800" />;
+        return <Layers className="h-6 w-6 text-zinc-100" />;
       case 2:
-        return <Code2 className="h-6 w-6 text-slate-800" />;
-      case 3:
-        return <DollarSign className="h-6 w-6 text-slate-800" />;
+        return <DollarSign className="h-6 w-6 text-zinc-100" />;
     }
   };
 
   return (
-    <section className="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-b border-gray-100 my-4">
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4 divide-y md:divide-y-0 md:divide-x divide-gray-100">
+    <section className="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-b border-zinc-800 my-4">
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 md:gap-4 divide-y md:divide-y-0 md:divide-x divide-gray-100">
         {PORTFOLIO_STATS.map((stat, idx) => (
           <div
             key={stat.label}
@@ -27,16 +25,16 @@ export const Stats: React.FC = () => {
             }`}
           >
             {/* Icon */}
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gray-50 border border-gray-100 text-slate-800 shadow-2xs">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-zinc-900 border border-zinc-800 text-zinc-100 shadow-2xs">
               {getIcon(idx)}
             </div>
 
             {/* Numbers & Labels */}
             <div>
-              <div className="text-2xl sm:text-3xl font-extrabold text-slate-950 font-sans tracking-tight">
+              <div className="text-2xl sm:text-3xl font-extrabold text-zinc-100 font-sans tracking-tight">
                 {stat.value}
               </div>
-              <div className="text-xs font-semibold text-slate-700 tracking-tight">
+              <div className="text-xs font-semibold text-zinc-100 tracking-tight">
                 {stat.label}
               </div>
               <div className="text-[11px] text-slate-400 mt-0.5 line-clamp-1">

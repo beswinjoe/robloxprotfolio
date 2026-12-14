@@ -5,7 +5,6 @@ import { Hero } from "@/components/Hero";
 import { GameGalleryCarousel } from "@/components/GameGalleryCarousel";
 import { Stats } from "@/components/Stats";
 import { GameAnalysisSection } from "@/components/GameAnalysisSection";
-import { BugReportSystem } from "@/components/BugReportSystem";
 import { SkillsSection } from "@/components/SkillsSection";
 import { AboutSection } from "@/components/AboutSection";
 import { ContactSection } from "@/components/ContactSection";
@@ -13,7 +12,7 @@ import { Footer } from "@/components/Footer";
 
 export default function Home() {
   return (
-    <div className="relative min-h-screen bg-white text-slate-900 antialiased selection:bg-rose-500 selection:text-white">
+    <div className="relative min-h-screen bg-black text-zinc-100 antialiased selection:bg-rose-500 selection:text-white">
       {/* 1. Slim White Sticky Navigation */}
       <Navbar />
 
@@ -30,8 +29,6 @@ export default function Home() {
         {/* 5. Game Analysis Portfolio (Paid Studio QA, QA Central Archive, Additional Records) */}
         <GameAnalysisSection />
 
-        {/* 6. Documented Bug Reports & Reproducible Case Studies */}
-        <BugReportSystem />
 
         {/* 7. Technical Skills Matrix */}
         <SkillsSection />
