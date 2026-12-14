@@ -1,63 +1,63 @@
-"use client";
-
-import React from "react";
 import Link from "next/link";
-import Image from "next/image";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, GraduationCap } from "lucide-react";
+import type { CSSProperties } from "react";
 
-export const Hero: React.FC = () => {
+const skyline = [
+  [2, 4, 7, 5, 3],
+  [4, 6, 8, 6, 4],
+  [3, 5, 7, 4, 3],
+  [2, 4, 3, 3, 2],
+  [1, 2, 2, 1, 1],
+];
+
+function DataSculpture() {
   return (
-    <section id="hero" className="pt-32 pb-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-        {/* Left Column: Pill & Headline */}
-        <div className="lg:col-span-7 space-y-5">
-          {/* Tag / Pill */}
-          <div className="inline-flex items-center gap-2 rounded-full border border-gray-200/80 bg-gray-50/70 pl-2 pr-3.5 py-1 text-xs font-medium text-slate-700 shadow-2xs">
-            <div className="relative h-4.5 w-4.5 shrink-0">
-              <Image
-                src="/logo.png"
-                alt="Logo"
-                fill
-                sizes="18px"
-                className="object-contain"
-                unoptimized
-              />
-            </div>
-            <span>Roblox Scripter, Modeler &amp; Game Analyst</span>
+    <div className="sculpture" aria-hidden="true">
+      <div className="voxel-field">
+        {skyline.flatMap((row, y) => row.map((height, x) => (
+          <div
+            key={y * 5 + x}
+            className="voxel"
+            data-tone={x === 2 || x + y === 3 ? "rose" : height > 3 ? "ink" : "ice"}
+            style={{
+              left: x * 20 + "%",
+              top: y * 20 + "%",
+              "--height": height * 5 + "cqw",
+              "--phase": -(x + y) * 0.43 + "s",
+            } as CSSProperties}
+          >
+            <i /><i /><i />
           </div>
+        )))}
+      </div>
+    </div>
+  );
+}
 
-          {/* Headline */}
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-slate-950 font-sans leading-[1.08]">
-            I build and analyze <br />
-            <span className="text-rose-500">Roblox games.</span>
+export function Hero() {
+  return (
+    <section id="hero" className="relative isolate overflow-hidden pt-28 pb-6 lg:pt-32">
+      <div className="mx-auto grid max-w-7xl items-center gap-5 px-5 sm:px-8 lg:grid-cols-[1.15fr_1fr]">
+        <div className="hero-copy relative z-10">
+          <p className="mb-5 text-sm font-bold text-rose-600">Game Analyst &amp; Roblox Developer</p>
+          <h1 className="text-[clamp(2.65rem,5.2vw,5.1rem)] leading-[1.04] font-extrabold tracking-[-0.055em] text-slate-950">
+            I build games.<br />I study how<br /><span className="text-rose-500">people play.</span>
           </h1>
-        </div>
-
-        {/* Right Column: Narrative & Action Buttons */}
-        <div className="lg:col-span-5 space-y-6 lg:pl-4">
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-            I analyze how players progress, where they get stuck, and what developers can change. I also script gameplay in Luau and build 3D models.
+          <p className="mt-6 max-w-lg text-base leading-relaxed text-slate-600 sm:text-lg">
+            I’m Beswin Joe, a B.Tech student focused on Roblox data analytics and development. I study where players get stuck and build gameplay systems in Luau.
           </p>
-
-          {/* Buttons: View My Work ↗ & Hire Me */}
-          <div className="flex flex-wrap items-center gap-3 pt-1">
-            <Link
-              href="#game-analysis"
-              className="inline-flex items-center gap-2 rounded-xl bg-slate-950 px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-slate-800 transition-all active:scale-95 group"
-            >
-              <span>View My Work</span>
-              <ArrowUpRight className="h-4 w-4 text-slate-400 group-hover:text-white transition-colors" />
+          <p className="mt-4 flex items-center gap-2 text-sm font-semibold text-slate-800">
+            <GraduationCap className="shrink-0 text-rose-600" size={20} /> B.Tech in Artificial Intelligence &amp; Data Science
+          </p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link href="#game-analysis" className="group inline-flex items-center gap-3 rounded-full bg-slate-950 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-rose-600">
+              Explore my analysis <ArrowUpRight size={17} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
             </Link>
-
-            <Link
-              href="#contact"
-              className="inline-flex items-center justify-center rounded-xl border border-gray-300 bg-white px-6 py-3 text-sm font-semibold text-slate-800 shadow-2xs hover:bg-gray-50 hover:border-gray-400 transition-all active:scale-95"
-            >
-              <span>Hire Me</span>
-            </Link>
+            <Link href="#contact" className="rounded-full border border-slate-300 px-6 py-3.5 text-sm font-semibold transition-colors hover:bg-slate-100">Hire me</Link>
           </div>
         </div>
+        <DataSculpture />
       </div>
     </section>
   );
-};
+}

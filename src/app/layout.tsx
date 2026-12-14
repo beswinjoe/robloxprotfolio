@@ -37,7 +37,7 @@ const plusJakartaSans = localFont({
 export const metadata: Metadata = {
   title: "Beswin Joe — Roblox Developer & Game Analyst",
   description:
-    "Portfolio of Beswin Joe (beswinjee) — Roblox Luau Scripter, Gameplay Systems Developer, and Game Analyst.",
+    "Portfolio of Beswin Joe (beswinjee) — B.Tech student in Artificial Intelligence and Data Science focused on Roblox data analytics and development.",
   keywords: [
     "Beswin Joe",
     "beswinjee",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     "Roblox Game Analyst",
     "Luau Scripting",
     "Roblox Studio",
-    "Game Testing",
+    "Roblox Data Analytics",
     "Bug Reporting",
   ],
   authors: [{ name: "Beswin Joe", url: "https://beswinjoe.me/roblox" }],
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Beswin Joe — Roblox Developer & Game Analyst",
     description:
-      "Roblox Luau Scripter, Gameplay Systems Developer, and Game Analyst.",
+      "B.Tech student in Artificial Intelligence and Data Science focused on Roblox data analytics and development.",
   },
   icons: {
     icon: [

@@ -18,7 +18,7 @@ export const Navbar: React.FC = () => {
   }, []);
 
   const navLinks = [
-    { name: "Home", href: "#hero", active: true },
+    { name: "Home", href: "#hero" },
     { name: "Game Analysis", href: "#game-analysis" },
     { name: "Bug Reports", href: "#bug-reports" },
     { name: "Games", href: "#gallery" },
@@ -56,7 +56,7 @@ export const Navbar: React.FC = () => {
         </Link>
 
         {/* Center Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-7 lg:gap-9 text-sm font-medium text-slate-600">
+        <nav className="hidden lg:flex items-center gap-7 lg:gap-9 text-sm font-medium text-slate-600">
           {navLinks.map((link) => (
             <Link
               key={link.name}
@@ -64,17 +64,13 @@ export const Navbar: React.FC = () => {
               className="relative py-1 transition-colors hover:text-slate-950 group"
             >
               <span>{link.name}</span>
-              {link.active ? (
-                <span className="absolute bottom-0 left-0 right-0 h-0.5 rounded-full bg-slate-900" />
-              ) : (
-                <span className="absolute bottom-0 left-0 right-0 h-0.5 rounded-full bg-transparent group-hover:bg-slate-300 transition-colors" />
-              )}
+              <span className="absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0 rounded-full bg-rose-500 transition-transform group-hover:scale-x-100" />
             </Link>
           ))}
         </nav>
 
         {/* Right CTA Button: Contact ↗ */}
-        <div className="hidden md:flex items-center">
+        <div className="hidden lg:flex items-center">
           <Link
             href="#contact"
             className="inline-flex items-center gap-1.5 rounded-full bg-slate-950 px-5 py-2.5 text-xs font-semibold text-white transition-all duration-200 hover:bg-slate-800 active:scale-95 shadow-sm shadow-slate-950/10"
@@ -85,7 +81,7 @@ export const Navbar: React.FC = () => {
         </div>
 
         {/* Mobile Hamburger Menu */}
-        <div className="flex items-center md:hidden">
+        <div className="flex items-center lg:hidden">
           <button
             onClick={() => setIsOpen(!isOpen)}
             className="rounded-lg p-2 text-slate-700 hover:bg-slate-100 focus:outline-none"
@@ -98,7 +94,7 @@ export const Navbar: React.FC = () => {
 
       {/* Mobile Drawer */}
       {isOpen && (
-        <div className="border-b border-gray-100 bg-white px-4 pt-3 pb-6 md:hidden shadow-lg animate-in slide-in-from-top-2">
+        <div className="border-b border-gray-100 bg-white px-4 pt-3 pb-6 lg:hidden shadow-lg animate-in slide-in-from-top-2">
           <div className="flex flex-col space-y-2">
             {navLinks.map((link) => (
               <Link

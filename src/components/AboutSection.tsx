@@ -15,7 +15,7 @@ export const AboutSection: React.FC = () => {
             How I approach game analysis
           </h2>
           <p className="text-base text-slate-600 leading-relaxed font-normal">
-            I work directly with independent Roblox creators and studios to ensure game experiences are mechanically solid, well-replicated, and bug-free before launch.
+            I’m pursuing a B.Tech in Artificial Intelligence and Data Science. My focus is Roblox data analytics and development, especially how early gameplay decisions affect progression and retention.
           </p>
 
           <div className="pt-2 space-y-3">
@@ -23,10 +23,10 @@ export const AboutSection: React.FC = () => {
               <Shield className="h-5 w-5 text-emerald-600 shrink-0 mt-0.5" />
               <div>
                 <h4 className="text-xs font-bold text-slate-900 uppercase">
-                  Defect Isolation
+                  Player progression
                 </h4>
                 <p className="text-xs text-slate-600 mt-0.5 leading-relaxed">
-                  Delivering 100% reproducible step-by-step tickets with verified physics coordinates and telemetry captures.
+                  Which tutorial step takes the longest? Where do new players leave before their first reward?
                 </p>
               </div>
             </div>
@@ -38,7 +38,7 @@ export const AboutSection: React.FC = () => {
                   Developer Mindset
                 </h4>
                 <p className="text-xs text-slate-600 mt-0.5 leading-relaxed">
-                  Because I script gameplay systems in Luau, my reports pinpoint exact root causes and actionable architectural fixes.
+                  I use Luau to build and refine the mechanics behind those player experiences.
                 </p>
               </div>
             </div>

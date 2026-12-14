@@ -115,3 +115,90 @@ body {
     animation: none !important;
   }
 }
+
+/* The chart is decorative. Each column has two visible sides and a floating cap. */
+.sculpture {
+  container-type: inline-size;
+  position: relative;
+  width: 100%;
+  max-width: 42rem;
+  aspect-ratio: 1.1;
+  margin: auto;
+  background: radial-gradient(ellipse closest-side, #ffe4eb 0%, transparent 100%);
+}
+.voxel-field {
+  position: absolute;
+  width: 62%;
+  aspect-ratio: 1;
+  left: 19%;
+  top: 35%;
+  transform: rotateX(57deg) rotateZ(45deg);
+  transform-style: preserve-3d;
+}
+.voxel-field::before {
+  content: "";
+  position: absolute;
+  inset: -30%;
+  background: linear-gradient(#bbc4d955 1px, transparent 1px),
+              linear-gradient(90deg, #bbc4d955 1px, transparent 1px);
+  background-size: 12.5% 12.5%;
+  mask-image: radial-gradient(ellipse, black 37%, transparent 72%);
+}
+.voxel {
+  position: absolute;
+  width: 17.5%;
+  height: 17.5%;
+  transform-style: preserve-3d;
+  --cap: #fff;
+  --left: #d8e0ee;
+  --right: #a4b3cb;
+  animation: drift 5s ease-in-out var(--phase) infinite;
+}
+.voxel[data-tone="rose"] { --cap: #ff8098; --left: #fa355e; --right: #ad1039; }
+.voxel[data-tone="ink"] { --cap: #475774; --left: #24334f; --right: #101929; }
+.voxel i {
+  position: absolute;
+  inset: 0;
+  border: 1px solid #ffffff38;
+  background: var(--cap);
+  transform: translateZ(var(--height));
+}
+.voxel i:nth-child(2), .voxel i:nth-child(3) {
+  height: var(--height);
+  top: 100%;
+  transform-origin: top;
+  background: linear-gradient(var(--left), color-mix(in srgb,var(--left),black 14%));
+  transform: rotateX(90deg);
+}
+.voxel i:nth-child(3) {
+  top: 0;
+  left: 100%;
+  width: 100%;
+  transform-origin: top left;
+  transform: rotateZ(90deg) rotateX(90deg);
+  background: linear-gradient(var(--right), color-mix(in srgb,var(--right),black 16%));
+}
+@keyframes drift {
+  0%, 100% { transform: translateZ(0); }
+  50% { transform: translateZ(3cqw); }
+}
+@keyframes arrive {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-copy > * { animation: arrive .65s ease-out backwards; }
+  .hero-copy h1 { animation-delay: .09s; }
+  .hero-copy p:nth-of-type(2) { animation-delay: .16s; }
+  .hero-copy > div { animation-delay: .24s; }
+  @supports (animation-timeline: view()) {
+    main section:not(#hero) > h2, #modeling figure, #game-analysis article {
+      animation: arrive linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 30%;
+    }
+  }
+}
+@media (min-width: 1800px) {
+  html { font-size: clamp(16px, .95vw, 28px); }
+}
